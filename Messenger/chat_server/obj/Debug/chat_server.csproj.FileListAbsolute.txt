@@ -1,0 +1,8 @@
+C:\01_pro\ШАГ\kursovi\Messenger\chat_server\bin\Debug\chat_server.exe.config
+C:\01_pro\ШАГ\kursovi\Messenger\chat_server\bin\Debug\chat_server.exe
+C:\01_pro\ШАГ\kursovi\Messenger\chat_server\bin\Debug\chat_server.pdb
+C:\01_pro\ШАГ\kursovi\Messenger\chat_server\obj\Debug\chat_server.csproj.AssemblyReference.cache
+C:\01_pro\ШАГ\kursovi\Messenger\chat_server\obj\Debug\chat_server.csproj.SuggestedBindingRedirects.cache
+C:\01_pro\ШАГ\kursovi\Messenger\chat_server\obj\Debug\chat_server.csproj.CoreCompileInputs.cache
+C:\01_pro\ШАГ\kursovi\Messenger\chat_server\obj\Debug\chat_server.exe
+C:\01_pro\ШАГ\kursovi\Messenger\chat_server\obj\Debug\chat_server.pdb
